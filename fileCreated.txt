@@ -1,0 +1,7 @@
+This file is created using following step
+    Step1 : var fs=require("fs") -> import file system
+        fs stands for File System.
+        require("fs") Node.js ke built-in File System module ko import karta hai.
+        Iski help se hum files create, read, update aur delete kar sakte hain.
+    Step2 : writeFileSync() → File mein content write karta hai. File nahi hai toh create karta hai.
+        "fileCreated.txt" → Us file ka naam jismein content likhna hai. 
