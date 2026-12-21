@@ -4,10 +4,10 @@ const userDataSubmit=require("./userDataSubmit");
 
 http.createServer((req,res)=>{
     res.writeHead(200, {"content-type":"text/html"});
-    if(req.url=="/"){
+    if(req.url=="/" && req.method === "GET"){
         userForm(req, res);
-    }else if(req.url=="/submited"){
+    }else if(req.url=="/submited" && req.method === "POST"){
         userDataSubmit(req, res);
     }   
-    res.end();
+    // res.end();
 }).listen(4700);
