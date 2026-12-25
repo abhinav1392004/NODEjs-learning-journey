@@ -10,12 +10,11 @@ function userDataSubmit(req, res){
         let rowData=Buffer.concat(dataBody).toString();
         let readableData=queryString.parse(rowData);
 
-        fs.writeFile("userFormDataFile.txt", JSON.stringify(readableData), "utf-8", (err)=>{
+        fs.writeFileSync("userFormDataFile.txt", JSON.stringify(readableData), "utf-8", (err)=>{
         if(err){
             res.write("internal server error");
             return false;
         }
-        res.write("Data saved");
         res.end();
         });
     });

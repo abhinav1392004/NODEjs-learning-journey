@@ -8,6 +8,8 @@ http.createServer((req,res)=>{
         userForm(req, res);
     }else if(req.url=="/submited" && req.method === "POST"){
         userDataSubmit(req, res);
-    }   
-    // res.end();
+        res.write("User data saved");
+    }  
+
+    res.end();
 }).listen(4700);
